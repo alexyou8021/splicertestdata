@@ -4,7 +4,7 @@
     {
       "id": "fruit-bowl-2023",
       "name": "Fruit Bowl 2023: Donuts vs. Lotus",
-      "release": "fruit-bowl-2023",
+      "release": "testdata1.2",
       "parts": [
         "fruit-bowl-2023-part1",
         "fruit-bowl-2023-part2",
@@ -16,20 +16,8 @@
   ],
   "videos": [
     {
-      "file": "fruit-bowl-2023-sample-60s.mp4",
-      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/fruit-bowl-2023/fruit-bowl-2023-sample-60s.mp4",
-      "size": 18812201,
-      "sha256": "6c9a777357605a04a1a12f61aee798ffdcc505fb53f3221c55ea771aa294bf2e",
-      "duration": 60.06,
-      "width": 1280,
-      "height": 720,
-      "fps": 23.976,
-      "name": "fruit-bowl-2023-sample",
-      "description": "First 60 seconds of part 1, for quick checks"
-    },
-    {
-      "file": "fruit-bowl-2023-donuts-vs-lotus-part1.mp4",
-      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/fruit-bowl-2023/fruit-bowl-2023-donuts-vs-lotus-part1.mp4",
+      "file": "Fruit.Bowl.2023.Donuts.vs.Lotus.-.Part.1.mp4",
+      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/testdata1.2/Fruit.Bowl.2023.Donuts.vs.Lotus.-.Part.1.mp4",
       "size": 94478380,
       "sha256": "8fc9fa2dfa004686ac14fe18856991b723b3fb12f9c9049f9d413036935268f5",
       "duration": 304.304,
@@ -41,8 +29,8 @@
       "part": 1
     },
     {
-      "file": "fruit-bowl-2023-donuts-vs-lotus-part2.mp4",
-      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/fruit-bowl-2023/fruit-bowl-2023-donuts-vs-lotus-part2.mp4",
+      "file": "Fruit.Bowl.2023.Donuts.vs.Lotus.-.Part.2.mp4",
+      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/testdata1.2/Fruit.Bowl.2023.Donuts.vs.Lotus.-.Part.2.mp4",
       "size": 94219352,
       "sha256": "2c8d2b7e4c0999754b3551b8be383f562761682edc0539b88488bdd1c3fe140b",
       "duration": 304.304,
@@ -54,8 +42,8 @@
       "part": 2
     },
     {
-      "file": "fruit-bowl-2023-donuts-vs-lotus-part3.mp4",
-      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/fruit-bowl-2023/fruit-bowl-2023-donuts-vs-lotus-part3.mp4",
+      "file": "Fruit.Bowl.2023.Donuts.vs.Lotus.-.Part.3.mp4",
+      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/testdata1.2/Fruit.Bowl.2023.Donuts.vs.Lotus.-.Part.3.mp4",
       "size": 88668703,
       "sha256": "5fefa0902e63b145aaf083c8c195b70c467a74b170a05746f6b21d46cfc0e631",
       "duration": 304.304,
@@ -67,8 +55,8 @@
       "part": 3
     },
     {
-      "file": "fruit-bowl-2023-donuts-vs-lotus-part4.mp4",
-      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/fruit-bowl-2023/fruit-bowl-2023-donuts-vs-lotus-part4.mp4",
+      "file": "Fruit.Bowl.2023.Donuts.vs.Lotus.-.Part.4.mp4",
+      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/testdata1.2/Fruit.Bowl.2023.Donuts.vs.Lotus.-.Part.4.mp4",
       "size": 85487800,
       "sha256": "593db2ee2d9a7190829bf62990327b70e30f3323dbd4f705019c9e433fb5ebc5",
       "duration": 304.304,
@@ -80,8 +68,8 @@
       "part": 4
     },
     {
-      "file": "fruit-bowl-2023-donuts-vs-lotus-part5.mp4",
-      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/fruit-bowl-2023/fruit-bowl-2023-donuts-vs-lotus-part5.mp4",
+      "file": "Fruit.Bowl.2023.Donuts.vs.Lotus.-.Part.5.mp4",
+      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/testdata1.2/Fruit.Bowl.2023.Donuts.vs.Lotus.-.Part.5.mp4",
       "size": 87508824,
       "sha256": "d1f5f47f786456ba552ac827e25bac474562fd4956f1c79f5d327553973fa633",
       "duration": 303.993,
@@ -91,6 +79,30 @@
       "name": "fruit-bowl-2023-part5",
       "game": "fruit-bowl-2023",
       "part": 5
+    },
+    {
+      "file": "testclip1.mp4",
+      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/testdata1.2/testclip1.mp4",
+      "size": 11290523,
+      "sha256": "c824ca47a99fb0dafba91fa6ed48276311cc0124281523e1f4e4f30b52f5a19a",
+      "duration": 35.585,
+      "width": 1280,
+      "height": 720,
+      "fps": 23.976,
+      "name": "testclip1",
+      "description": "Raw clip with play for its whole length"
+    },
+    {
+      "file": "testclip2.mp4",
+      "url": "https://github.com/alexyou8021/splicertestdata/releases/download/testdata1.2/testclip2.mp4",
+      "size": 14287753,
+      "sha256": "4a77a17f2ae6f92e5610e77038f7258b5b1be7059e1daf771aec3013ebd0cfbe",
+      "duration": 69.774,
+      "width": 1280,
+      "height": 720,
+      "fps": 23.976,
+      "name": "testclip2",
+      "description": "Raw clip with play for its whole length"
     }
   ]
 }
